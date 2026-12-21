@@ -1,0 +1,9 @@
+{
+  "name": "seedance-2-6-desktop",
+  "version": "2.6.0",
+  "type": "module",
+  "description": "TypeScript storyboard and tier router for ByteDance Seedance 2.6",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  }
+}
